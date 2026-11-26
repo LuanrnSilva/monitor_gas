@@ -3,8 +3,8 @@
 #include <HTTPClient.h>
 
 // ===================== CONFIGURAÇÕES =====================
-#define WIFI_SSID "POCO X7 Pro"
-#define WIFI_PASS "luancamila"
+#define WIFI_SSID "iPhone de Sérgio"
+#define WIFI_PASS "sergio35e"
 
 #define SUPABASE_URL "https://rwierayxqfsdxjlbljbh.supabase.co"
 #define SUPABASE_KEY "sb_publishable_0VVk2PLkGKhTo-vpvyxIZA_dWy1qTnd"
