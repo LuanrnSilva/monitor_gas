@@ -6,8 +6,8 @@
 #define WIFI_SSID "POCO X7 Pro"
 #define WIFI_PASS "luancamila"
 
-#define SUPABASE_URL "https://ulduuuthjzjhxzqqpvwz.supabase.co"
-#define SUPABASE_KEY "sb_publishable_eq3KDNo3wj0wbmGdpRu2yw_mMpdLHDU"
+#define SUPABASE_URL "https://rwierayxqfsdxjlbljbh.supabase.co"
+#define SUPABASE_KEY "sb_publishable_0VVk2PLkGKhTo-vpvyxIZA_dWy1qTnd"
 
 #define USAR_TELEGRAM 1
 #define TELEGRAM_BOT_TOKEN "8926432555:AAGS7rsFqB_HctddQArH39_IR5EoKHks3z8"
